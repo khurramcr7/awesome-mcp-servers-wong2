@@ -553,6 +553,8 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
 
+- **[zeroH MCP](https://github.com/khurramcr7/zeroH-MCP)** - Deterministic AI hallucination guardrail, exact rational math/step SHA-256 ledger, 8-Gate Python AST security auditor, and quantum resource estimator (stdio & remote HTTPS at `https://onexi.tech/mcp`).
+
 ## Clients
 
 - **[MBro](https://github.com/sitbon/magg/blob/main/docs/mbro.md)** - A powerful interactive terminal **M**CP **Bro**wser client with tab completion and automatic documentation that allows you to work with multiple MCP servers, manage tools, and create complex workflows using AI assistants.
